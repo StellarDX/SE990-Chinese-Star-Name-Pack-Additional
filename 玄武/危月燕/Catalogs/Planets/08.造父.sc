@@ -9,7 +9,8 @@ Star "14 Cep A"
 	Class           "O9III"
 	AbsMagn         -4.67 // 计算的值
 	MassSol         16.0
-	RadSol          11.7
+	//RadSol          11.7
+	DimensionsSol   (21, 21, 24.8) // (21, 21, 26.2)
 	LumBol          79000
 	Teff            32000
 
@@ -17,7 +18,8 @@ Star "14 Cep A"
 	{
 		PeriodDays      3.070507
 		Eccentricity    0.0
-		Inclination     49
+		Inclination     48.1 // 50.1
+		Epoch           2455032.019
 	}
 }
 
@@ -27,7 +29,8 @@ Star "14 Cep B"
 	ParentBody      "Gaia DR3 2199161386015469312"
 	Class           "N9.7V" // ON9.7
 	MassSol         6.5
-	RadSol          9.4
+	//RadSol          9.4
+	DimensionsSol   (14.2, 14.2, 18.6) // (12.2, 12.2, 13.8)
 	LumBol          45000
 	Teff            28000
 }
