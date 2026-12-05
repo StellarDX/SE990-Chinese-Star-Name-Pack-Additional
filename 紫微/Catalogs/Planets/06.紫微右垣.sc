@@ -2,22 +2,23 @@
 // Object types: Spectroscopic Binary,Near-IR Source (λ < 3 µm),Spectroscopic Binary,Star,Infra-Red Source 
 Star "6 Dra A"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "6 Dra"
 	Class           "K2.5IIIFe-2"
 	AbsMagn         -1.35
-	MassKg          1.48950952444953e+31 // log(g) = 2.2 cm/s^2
-	RadSol          36
-	LumBol          602.72
-	Teff            4210
-	FeH             -0.21
+	MassSol         1.28
+	RadSol          33
+	LumBol          316
+	Teff            4134
+	FeH             -0.22
+	Age             2.2
 
 	BinaryOrbit
 	{
 		PeriodDays      561.7
 		Asini           0.34
 		Eccentricity    0.262
-		Epoch           2445525
+		Epoch           2445525.5
 		ArgOfPericenter 189
 		MeanAnomaly     0
 	}
@@ -33,14 +34,14 @@ Star "6 Dra B"
 // Object types: Double or Multiple Star,Spectroscopic Binary,High Proper Motion Star,Near-IR Source (λ < 3 µm),Spectroscopic Binary,Variable Star,Double or Multiple Star,Star,Infra-Red Source,Long-Period Variable Candidate,X-ray Source 
 Star "4 Dra A"
 {
-	DateUpdated     "2024-04-28"
+	DateUpdated     "2026-12-04"
 	ParentBody      "4 Dra"
 	Class           "M3IIIa"
 	AbsMagn         -1.37
-	MassSol         4.8
-	RadSol          134
-	LumBol          4074
-	Teff            3500
+	MassSol         1.64
+	RadSol          111.0
+	LumBol          2122
+	Teff            3718
 
 	BinaryOrbit
 	{
@@ -58,6 +59,8 @@ Star "4 Dra B"
 	ParentBody      "4 Dra"
 	Class           "WD"
 	MassSol         0.8
+	RadSol          0.0094
+	LumBol          6.6E-3 // 22E-3
 	Teff            20000
 }
 
