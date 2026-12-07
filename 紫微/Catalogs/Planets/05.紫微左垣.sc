@@ -17,14 +17,14 @@ Barycenter "BET Cep A"
 
 Star "BET Cep Aa"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-07"
 	ParentBody      "BET Cep A"
 	Class           "B1IV"
 	AbsMagn         -3.03
 	MassSol         7.4
-	RadSol          5.6
-	LumBol          15100
-	Teff            27000
+	RadSol          7.22
+	LumBol          20000
+	Teff            23600
 	FeH             -0.23
 	Age             0.0087
 
@@ -75,12 +75,12 @@ Star "BET Cep B/Gaia DR3 2272185755698491264/TIC 321818582/ADS 15032 B/BD+69 117
 	Parallax        4.2104
 	AppMagn         8.63
 	Class           "A1V"
-	AbsMagn         1.75 // 计算的值
-	MassKg          5.50702424006835e+30 // log(g) = 4.130 cm/s^2
-	RadSol          2.372681 // Gaia DR3
-	LumBol          57.15144068084724 // 计算的值
-	Teff            10303
-	FeH             0.579
+	MassSol         2.685
+	RadSol          2.425 // Gaia DR4
+	LumBol          50.04937848009735 // 计算的值
+	Teff            9859
+	FeH             0.797
+	Age             0.12445146117713850870476372770378 // log(Age) = 8.095
 }
 
 // Object * 79 Dra  ---  Spectroscopic Binary  ---  OID=@264679   (@@6632,1)  ---  coobox=918 
@@ -115,30 +115,32 @@ Star "79 Dra B"
 // NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HIP&number=111532
 Barycenter "31 Cep A"
 {
-	ParentBody      "31 Cep"
+	ParentBody      "HD 214470"
 	BinaryOrbit
 	{
 		Period          23733
 		Separation      1319.84934781777 // 22.885"
+		PositionAngle   125
 	}
 }
 
 Star "31 Cep Aa"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-07"
 	ParentBody      "31 Cep A"
 	Class           "F2II"
-	AbsMagn         1.9 // 计算的值 (AppMagn = 5.70)
-	MassKg          4.0733616465166e+30 // log(g) = 3.619 cm/s^2
-	RadSol          3.675 // Gaia DR3
-	LumBol          24.592546082592957 // 计算的值
-	Teff            6705
-	FeH             0.227
+	MassSol         2.0675
+	RadSol          3.315
+	LumBol          22.02581300506158 // 计算的值
+	Teff            6868 // Gaia DR4
+	FeH             0.692
+	Age             0.89639618594994995579234190201914 // log(Age) = 8.9525
 
 	BinaryOrbit // NSS SB2
 	{
-		PeriodDays      2 // 0.7236 (粘一块了)
+		PeriodDays      0.7236 // 粘一块了
 		Eccentricity    0.065
+		Separation      0.02416503740101851 // 0.419 mas
 		Inclination     0.0
 		AscendingNode   0.0
 		Epoch           2457388.700
@@ -156,7 +158,7 @@ Star "31 Cep Ab"
 
 Star "31 Cep B"
 {
-	ParentBody      "31 Cep"
+	ParentBody      "HD 214470"
 	Class           "WD?"
 	MassSol         0.50
 }
@@ -167,26 +169,26 @@ Remove "GAM Cep A" {ParentBody "Errai"}
 Remove "GAM Cep B" {ParentBody "Errai"}
 Star "GAM Cep A"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-07"
 	ParentBody      "GAM Cep"
 	Class           "K1III-IVCN1"
 	AbsMagn         2.62
-	MassSol         1.294
-	RadSol          4.93
+	MassSol         1.26
+	RadSol          4.75
 	LumBol          11.6
-	Teff            4792
-	FeH             -0.05
-	Age             3.25
+	Teff            4806
+	FeH             0.20
+	Age             5.7
 
 	BinaryOrbit
 	{
-		Period          66.84
-		Separation      19.56
-		Eccentricity    0.4144
-		Inclination     120.18
-		AscendingNode   18.32
-		Epoch           2448469.559326562564820
-		ArgOfPericenter 160.49
+		Period          69.9
+		Separation      20.07
+		Eccentricity    0.422
+		Inclination     119.8
+		AscendingNode   17.2
+		Epoch           2473832
+		ArgOfPericenter 161.9
 		MeanAnomaly     0
 	}
 }
@@ -206,7 +208,7 @@ Planet	"GAM Cep b/HD 222404 b/Tadmor/Errai b"
 	ParentBody     "GAM Cep A"
 	DiscMethod     "RadVel"
 	DiscDate       "2003"
-	MassJup        9.4
+	MassJup        1.62
 
 	Surface {Preset "jupiter_cold_saturn.cfg"}
 	Atmosphere
@@ -220,12 +222,16 @@ Planet	"GAM Cep b/HD 222404 b/Tadmor/Errai b"
 
 	Orbit
 	{
-		Epoch           2453227
-		PeriodDays      903.3
-		SemiMajorAxis   2.05
-		Eccentricity    0.049
-		Inclination     9.6
-		ArgOfPericen    94.6
+		/*
+			One 2026 study, however, noted inconsistencies between the astrometric inclination (and consequently mass) and longitude of 
+			the node estimates, making the planet's true mass uncertain. The 2018 mass measurement for the planet also relies in an 
+			inclination for the companion star of 101.5°, much lower than typical values.
+		*/
+		Epoch           2455980
+		Period          2.475
+		SemiMajorAxis   1.978
+		Eccentricity    0.07
+		ArgOfPericen    295
 	}
 }
 
