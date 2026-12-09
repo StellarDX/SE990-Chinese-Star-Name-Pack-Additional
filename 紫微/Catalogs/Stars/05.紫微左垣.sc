@@ -129,7 +129,7 @@ Star "少卫增四(紫微左垣)/80 Dra/Gaia DR3 2230725272454627456/TIC 3666333
 
 // Object * 31 Cep  ---  Spectroscopic Binary  ---  OID=@252042   (@@6313,3)  ---  coobox=923 
 // Object types: Spectroscopic Binary,Near-IR Source (λ < 3 µm),High Proper Motion Star,Star,Infra-Red Source,UV-emission Source 
-//Remove "31 Cep"
+Remove "31 Cep"
 StarBarycenter "少卫增五(紫微左垣)/少卫增六(紫微左垣)/31 Cep/Gaia DR3 2231107421466197120/TIC 367008886/PLX 5476/LSPM J2235+7338/ASCC 61186/USNO-B1.0 1636-00123090/AG+73 598/BD+72 1049/FK5 851/GC 31567/GCRV 14207/GEN# +1.00214470/GSC 04488-00872/HD 214470/HIC 111532/HIP 111532/HR 8615/IRAS 22345+7322/N30 4978/PMC 90-93 598/PPM 11278/ROT 3298/SAO 10425/SKY# 42971/TD1 29238/TYC 4488-872-1/UBV 19362/UBV M 26518/[HFE83] 1512/uvby98 100214470/2MASS J22354607+7338355/PLX 5476.00/WEB 19935/Gaia DR2 2231107421466197120"
 {
 	DateUpdated     "2026-12-07"
@@ -137,6 +137,7 @@ StarBarycenter "少卫增五(紫微左垣)/少卫增六(紫微左垣)/31 Cep/Gai
 	RA              22 35 46.134233952
 	Dec             73 38 35.46799728
 	Parallax        17.3391
+	AppMagn         5.05 // Stellarium
 	Class           "F2II"
 }
 

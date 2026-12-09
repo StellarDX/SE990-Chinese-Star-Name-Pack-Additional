@@ -22,9 +22,10 @@ Star "天柱增三/74 Dra/Gaia DR3 2298101352139398144/TIC 264053070/2MASS J2029
 	RA              20 29 27.5631080784
 	Dec             81 5 28.594098132
 	Parallax        15.6244
-	AppMagn         5.95 // Stellarium
+	AppMagn         5.97 // Stellarium
 	Class           "K0II"
 	// Measures     
+	AbsMagn         1.849016743939013 // +0.09
 	MassSol         1.975
 	RadSol          5.325
 	LumBol          17.457664038387307 // 计算的值
@@ -57,9 +58,10 @@ Star "天柱增六/35 Dra/HIP 87234/Gaia DR3 1656990278195317120/TIC 441813918/P
 	RA              17 49 27.0323669376
 	Dec             76 57 46.36533996
 	Parallax        31.5877
-	AppMagn         5 // Stellarium
+	AppMagn         5.01 // Stellarium
 	Class           "F6IV-Vs"
 	// Measures     
+	AbsMagn         2.5074900235312527 // -100E-6
 	MassSol         1.391
 	RadSol          2.42
 	LumBol          7.825670416572284 // 计算的值

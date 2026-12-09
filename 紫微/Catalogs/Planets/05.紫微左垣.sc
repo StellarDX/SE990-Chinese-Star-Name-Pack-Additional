@@ -115,7 +115,7 @@ Star "79 Dra B"
 // NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HIP&number=111532
 Barycenter "31 Cep A"
 {
-	ParentBody      "HD 214470"
+	ParentBody      "31 Cep"
 	BinaryOrbit
 	{
 		Period          23733
@@ -129,6 +129,7 @@ Star "31 Cep Aa"
 	DateUpdated     "2026-12-07"
 	ParentBody      "31 Cep A"
 	Class           "F2II"
+	AbsMagn         1.2201327565955302 // -0.025
 	MassSol         2.0675
 	RadSol          3.315
 	LumBol          22.02581300506158 // 计算的值
@@ -158,7 +159,7 @@ Star "31 Cep Ab"
 
 Star "31 Cep B"
 {
-	ParentBody      "HD 214470"
+	ParentBody      "31 Cep"
 	Class           "WD?"
 	MassSol         0.50
 }

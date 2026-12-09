@@ -81,6 +81,7 @@ Star "少辅增一/27 UMa/HIP 47654/AP J09425713+7215094/Gaia DR3 11200331232520
 	AppMagn         5.142
 	Class           "K0III"
 	// Measures     
+	AbsMagn         -0.7516167944693458 // -0.0675
 	MassSol         3.19
 	RadSol          18.65 // Gaia DR4
 	LumBol          176.6798631526196 // 计算的值

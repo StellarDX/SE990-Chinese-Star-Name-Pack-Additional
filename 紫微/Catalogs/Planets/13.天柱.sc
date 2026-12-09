@@ -42,6 +42,7 @@ Star "75 Dra A"
 	DateUpdated     "2026-12-06"
 	ParentBody      "75 Dra"
 	Class           "G9III"
+	AbsMagn         -0.3030937489804485 // -0.0475
 	MassSol         2.83
 	RadSol          15.175
 	LumBol          121.65069544468615 // 计算的值
@@ -64,6 +65,7 @@ Star "BD+80 659B/Gaia DR3 2298390867294759808/TIC 398238193/CCDM J20282+8126B/CS
 	ParentBody      "75 Dra"
 	Parallax        7.4963
 	AppMagn         11.34
+	AbsMagn         5.641734792905467 // +0.0725
 	MassSol         0.895
 	RadSol          0.8235
 	LumBol          0.5001051593474664 // 计算的值
