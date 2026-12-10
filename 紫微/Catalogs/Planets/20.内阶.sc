@@ -105,19 +105,20 @@ Star "HD 237611/HIP 35787/Gaia DR3 988827610435458816/TIC 51263518/ADS 6012 D/AG
 
 // Object * pi.02 UMa b  ---  Extra-solar Planet  ---  OID=@3801902   (@@-1,255)  ---  coobox=3320 
 // Object types: Extra-solar Planet,Star,Extra-solar Planet Candidate 
+Remove "4 UMa b" {ParentBody "4 UMa"}
 Planet "PI2 UMa b/4 UMa b/HD 73108b"
 {
 	ParentBody     "4 UMa"
 	DiscMethod     "RadVel"
 	DiscDate       "2007"
-	MassJup        7.1
+	MassJup        6.980
 
 	Orbit
 	{
 		Epoch           2452987.394
-		PeriodDays      269.3
-		SemiMajorAxis   0.87
-		Eccentricity    0.432
+		PeriodDays      268.1
+		SemiMajorAxis   0.87189
+		Eccentricity    0.440
 		ArgOfPericen    23.81
 	}
 }

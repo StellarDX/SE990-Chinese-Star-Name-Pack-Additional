@@ -328,7 +328,7 @@ Star "15 Lyn A"
 	}
 }
 
-Star "15 Lyn A"
+Star "15 Lyn B"
 {
 	ParentBody      "HIP 33449"
 	Class           "F8V"

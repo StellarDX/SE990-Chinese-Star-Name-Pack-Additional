@@ -2,14 +2,14 @@
 // Object types: High Proper Motion Star,Double or Multiple Star,Star 
 Star "SIG2 UMa A/GJ 335 A/Gaia DR3 1068982214258617216/ADS 7203 A/CCDM J09105+6707A/CSI+67 577 3/IDS 09016+6732 A/WDS J09104+6708A/** STF 1306A/TYC 4141-1496-1/UCAC4 786-020295/Gaia DR2 1068982214258617216"
 {
-	DateUpdated     "2024-05-02"
+	DateUpdated     "2026-12-09"
 	ParentBody      "SIG2 UMa"
 	Class           "F6IV-V"
 	AbsMagn         3.18 // Bolometric
 	MassSol         1.31
-	RadSol          1.75
-	LumBol          4.207250527667699 // 计算的值
-	Teff            6276
+	RadSol          1.70
+	LumBol          4.31
+	Teff            6381
 	FeH             -0.03
 
 	BinaryOrbit     
