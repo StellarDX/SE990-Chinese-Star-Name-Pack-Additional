@@ -68,7 +68,7 @@ Star "4 Dra B"
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source 
 Star "HD 42818 A"
 {
-	DateUpdated     "2024-04-28"
+	DateUpdated     "2026-12-12"
 	ParentBody      "HD 42818"
 	Class           "A0Vn"
 	AbsMagn         +1.11
@@ -79,15 +79,16 @@ Star "HD 42818 A"
 	FeH             0.3
 	Age             0.099
 
-	BinaryOrbit // 程序生成
+	BinaryOrbit // Gaia DR4 OrbitalAlternative
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   0.209706516
-		Eccentricity    0.633327629
-		Inclination     -0.349334717
-		AscendingNode   0
-		ArgOfPericenter -121.17527
-		MeanAnomaly     -20.4236801
+		PeriodDays      3505.6775840576893
+		//SemiMajorAxis   0.9514362910294171 // 17.734772464788342 mas (A)
+		Eccentricity    0.4977170818716395
+		Inclination     147.40956643701716
+		AscendingNode   126.11953302736494
+		Epoch           2457958.296933980838773 // 2017.5 + 22.025057213538773 d
+		ArgOfPericenter 292.5694848754753
+		MeanAnomaly     0
 	}
 }
 
