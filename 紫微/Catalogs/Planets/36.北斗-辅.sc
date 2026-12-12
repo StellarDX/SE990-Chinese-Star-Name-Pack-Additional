@@ -65,7 +65,7 @@ Star "36 UMa B/GJ 394/Gaia DR3 853820948481913472/MCC 30/TIC 416519074/PLX 2457/
 	LumBol          0.10
 	Teff            4132
 	FeH             -0.08
-	Age             5
+	Age             1.0
 }
 
 // Object * 40 UMa  ---  Spectroscopic Binary  ---  OID=@535821   (@@3948,0)  ---  coobox=3476 
