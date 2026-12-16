@@ -82,7 +82,7 @@ Star "HD 42818 A"
 	BinaryOrbit // Gaia DR4 OrbitalAlternative
 	{
 		PeriodDays      3505.6775840576893
-		//SemiMajorAxis   0.9514362910294171 // 17.734772464788342 mas (A)
+		Separation      6.455581696356975 // 17.734772464788342 mas (A)
 		Eccentricity    0.4977170818716395
 		Inclination     147.40956643701716
 		AscendingNode   126.11953302736494
@@ -95,7 +95,8 @@ Star "HD 42818 A"
 Star "HD 42818 B"
 {
 	ParentBody      "HD 42818"
-	Class           "F9.9?" // 温度比主星低
+	Class           ""
+	MassSol         0.4304167477788975 // 根据主星轨道计算
 }
 
 // Object HD 23089  ---  Double or Multiple Star  ---  OID=@256462   (@@2374,0)  ---  coobox=2832 
