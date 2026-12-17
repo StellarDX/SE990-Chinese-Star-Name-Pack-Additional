@@ -171,12 +171,18 @@ Star "108 Her B"
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,UV-emission Source 
 Star "100 Her A/HIP 88818/Gaia DR3 4579990675911466624/TIC 320932914/ADS 11089 A/AG+26 1797/BD+26 3178A/CCDM J18079+2606A/CEL 4628/CSI+26 3178 1/GC 24721/GCRV 10583/GEN# +1.00166045/HD 166045/HIC 88818/HR 6781/IDS 18038+2605 A/PPM 106809/ROT 2555/SAO 85753/SKY# 32952/UBV 15424/UBV M 22666/YZ 26 8675/2MASS J18074956+2606047/TYC 2095-3224-1/WDS J18078+2606Aa,Ab/PMSC 18038+2605Aab/** STF 2280A/** CHR 67/WDS J18078+2606A/WEB 15050/Gaia DR2 4579990675911466624"
 {
-	DateUpdated     "2024-05-11"
+	DateUpdated     "2026-12-17"
 	ParentBody      "100 Her"
 	Parallax        15.6527
 	AppMagn         5.819
 	Class           "A3V"
-	AbsMagn         1.79 // 计算的值
+	AbsMagn         1.721946308122367 // -0.07
+	MassSol         1.995
+	RadSol          2.025
+	LumBol          14.548999996161916 // 计算的值
+	Teff            7922 // Gaia DR4
+	FeH             -0.364
+	Age             0.2818382931264449 // log(Age) = 8.45
 
 	BinaryOrbit     
 	{
@@ -188,12 +194,18 @@ Star "100 Her A/HIP 88818/Gaia DR3 4579990675911466624/TIC 320932914/ADS 11089 A
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
 Star "100 Her B/HIP 88817/Gaia DR3 4579990675911464704/TIC 320932916/ADS 11089 B/AG+26 1796/BD+26 3178B/BD+26 3178/CCDM J18079+2606B/CSI+26 3178 2/GC 24720/GCRV 10582/GEN# +1.00166046/HD 166046/HIC 88817/HR 6782/IDS 18038+2605 B/N30 4030/PPM 106808/ROT 2556/SAO 85752/SKY# 32953/UBV 15425/UBV M 22667/YZ 26 8674/uvby98 100166046/2MASS J18074950+2605504/WDS J18078+2606B/TYC 2095-3225-1/** STF 2280B/PMSC 18038+2605B/WEB 15051/Gaia DR2 4579990675911464704"
 {
-	DateUpdated     "2024-05-11"
+	DateUpdated     "2026-12-17"
 	ParentBody      "100 Her"
 	Parallax        15.6586
 	AppMagn         5.79
 	Class           "A3V"
-	AbsMagn         1.76 // 计算的值
+	AbsMagn         1.6667646508528038 // -0.097
+	MassSol         1.83
+	RadSol          1.81
+	LumBol          13.375660212916829 // 计算的值
+	Teff            8205 // Gaia DR4
+	FeH             0.097
+	Age             0.5888436553555884 // log(Age) = 8.77
 }
 
 // Object * 113 Her  ---  Spectroscopic Binary  ---  OID=@2786616   (@@57541,5)  ---  coobox=19842 

@@ -303,7 +303,7 @@ Remove "100 Her A"
 Remove "100 Her B"
 StarBarycenter "中山增七/100 Her/PMSC 18038+2605/** STF 2280/WDS J18078+2606AB/CCDM J18079+2606AB/IRAS 18057+2605/1RXS J180749.6+260558"
 {
-	DateUpdated     "2024-05-11"
+	DateUpdated     "2026-12-17"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              18 7 49.6
 	Dec             26 6 4

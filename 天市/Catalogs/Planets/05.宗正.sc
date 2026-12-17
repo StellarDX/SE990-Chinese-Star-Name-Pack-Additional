@@ -1,8 +1,11 @@
-// Object * 41 Oph  ---  Double or Multiple Star  ---  OID=@2637644   (@@52811,2)  ---  coobox=17365 
-// Object types: Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
-Star "41 Oph A"
+// Object * 41 Oph A  ---  High Proper Motion Star  ---  OID=@13281269   (@@-1,255)  ---  coobox=17365 
+// Object types: High Proper Motion Star,Double or Multiple Star,Star 
+Star "TYC 5066-1267-1/CCDM J17166-0027A/** A 2984A/WDS J17166-0027A/41 Oph A"
 {
-	DateUpdated     "2024-05-16"
+	DateUpdated     "2026-12-17"
+	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
+	RA              17 16 36.687438
+	Dec             0 26 43.11865
 	ParentBody      "41 Oph"
 	Class           "K2III"
 	AbsMagn         0.72
@@ -26,8 +29,12 @@ Star "41 Oph A"
 	}
 }
 
-Star "41 Oph B"
+Star "TYC 5066-1267-2/CCDM J17166-0027B/** A 2984B/WDS J17166-0027B/41 Oph B"
 {
+	DateUpdated     "2026-12-17"
+	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
+	RA              17 16 36.687438
+	Dec             0 26 43.11865
 	ParentBody      "41 Oph"
 	Class           "F9?"
 }
