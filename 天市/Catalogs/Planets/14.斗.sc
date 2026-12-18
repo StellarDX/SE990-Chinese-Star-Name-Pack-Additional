@@ -27,16 +27,5 @@ Star "21 Her B"
 
 // 11 Oph b, not on Simbad
 Remove "11 Oph b" {ParentBody "11 Oph"}
-Planet "11 Oph b"
-{
-	ParentBody     "28 Her"
-	DiscMethod     "Imaging"
-	DiscDate       "2007"
-	MassJup        21.0
-
-	Orbit
-	{
-		PeriodDays      730000.0
-		SemiMajorAxis   243.0
-	}
-}
+// 目前网上查到的有个叫Oph 11的恒星，与11 Oph是不一样的，似乎很多网站都把Oph 11 B和11 Oph搞混了
+// 总之11 Oph周围目前应该是没有发现行星的迹象的

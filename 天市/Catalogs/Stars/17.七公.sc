@@ -60,7 +60,7 @@ Star "七公增四/UPS Her/HIP 78592/Gaia DR3 1398436236272992256/TIC 417582433/
 Remove "BET Boo"
 Star "七公增五/BET Boo/HIP 73555/Gaia DR3 1296713990316692096/TIC 262880505/42 Boo/PLX 3399/AAVSO 1458+40/AG+40 1433/BD+40 2840/FK5 555/GC 20226/GCRV 8706/GEN# +1.00133208/GSC 03047-01258/HD 133208/HIC 73555/HR 5602/IRAS 15000+4035/IRC +40263/JP11 2565/N30 3392/NSV 6898/PMC 90-93 393/PPM 54491/RAFGL 1748/ROT 2140/SAO 45337/SKY# 27274/TD1 17908/TYC 3047-1258-1/UBV 13041/UBV M 20520/[GKL99] 312/[HFE83] 1069/[L91b] 245/2MASS J15015676+4023259/PLX 3399.00/Nekkar/1RXS J150157.4+402327/WEB 12582/Gaia DR2 1296713990315380736"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              15 1 56.7623044453
 	Dec             40 23 26.04685366
@@ -69,13 +69,13 @@ Star "七公增五/BET Boo/HIP 73555/Gaia DR3 1296713990316692096/TIC 262880505/
 	Class           "G8IIIaFe-0.5" // 可能有一颗红矮星伴星
 	// Measures     
 	AbsMagn         -0.70
-	MassSol         3.4
-	RadSol          21.5
-	LumBol          170 // 194
-	Teff            4932
-	FeH             -0.13
+	MassSol         3.23
+	RadSol          18.44
+	LumBol          188
+	Teff            4997
+	FeH             -0.086
 	RotationPeriod  4800
-	Age             0.240 // 0.251
+	Age             0.320
 }
 
 // Object * 40 Boo  ---  High Proper Motion Star  ---  OID=@580549   (@@11242,4)  ---  coobox=1369 
@@ -105,7 +105,7 @@ Star "七公增六/40 Boo/HIP 73369/Gaia DR3 1296505804661959936/TIC 28348102/AG
 Remove "ZET CrB"
 StarBarycenter "七公增七/ZET CrB/7 CrB/ADS 9737/CCDM J15394+3638/IDS 15356+3658/PMSC 15356+3657/WDS J15394+3638"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              15 39 22.6728430896
 	Dec             36 38 8.919815568

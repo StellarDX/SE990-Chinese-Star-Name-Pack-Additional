@@ -3,7 +3,7 @@
 Remove "ETA Her"
 Star "天纪增一/ETA Her/GJ 636/HIP 81833/Gaia DR3 1352588216303348608/TIC 57192070/PLX 3803/44 Her/AG+39 1615/BD+39 3029/BDS 7738 A/CCDM J16428+3855A/CSI+39 3029 1/FK5 626/GC 22502/GCRV 9613/GEN# +1.00150997/GSC 03070-01595/HD 150997/HIC 81833/HR 6220/IDS 16395+3907 A/IRAS 16411+3900/IRC +40287/JP11 2787/N30 3736/NSV 7934/PMC 90-93 447/PPM 79578/RAFGL 1885/ROT 2377/SAO 65504/SKY# 30100/TD1 19485/TYC 3070-1595-1/UBV 14177/UBV M 21640/[HFE83] 1194/2MASS J16425376+3855202/PLX 3803.00/[ZEH2003] RX J1642.9+3855 1/RX J1642.9+3855/1RXS J164254.0+385506/WDS J16429+3855A/WEB 13825/Gaia DR2 1352588216301488000"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              16 42 53.7649454572
 	Dec             38 55 20.117710727
@@ -12,12 +12,12 @@ Star "天纪增一/ETA Her/GJ 636/HIP 81833/Gaia DR3 1352588216303348608/TIC 571
 	Class           "G7IIIFe-1"
 	// Measures     
 	AbsMagn         0.84
-	MassSol         2.13
-	RadSol          8.9
-	LumBol          50
-	Teff            4900
-	FeH             -0.28
-	Age             1
+	MassSol         2.01
+	RadSol          9.28
+	LumBol          45.8
+	Teff            5025
+	FeH             -0.198
+	Age             1.08
 }
 
 // Object * 25 Her  ---  Double or Multiple Star  ---  OID=@2915372   (@@50780,16)  ---  coobox=17914 
@@ -33,7 +33,6 @@ StarBarycenter "天纪增二/25 Her/HIP 80460/Gaia DR3 1331198076578089728/TIC 3
 	AppMagn         5.54
 	Class           "A5V"
 }
-
 
 // Object * nu.02 CrB  ---  High Proper Motion Star  ---  OID=@2860519   (@@50828,5)  ---  coobox=17897 
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Infra-Red Source 

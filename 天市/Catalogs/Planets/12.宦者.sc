@@ -2,15 +2,16 @@
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,Star,Infra-Red Source 
 Star "54 Her A"
 {
-	DateUpdated     "2024-05-17"
+	DateUpdated     "2026-12-18"
 	ParentBody      "54 Her"
 	Class           "K4III"
-	AbsMagn         0.126 // 计算的值
-	MassKg          3.7785488701342e+30 // log(g) = 1.961 cm/s^2
-	RadSol          23.875 // Gaia DR3
-	LumBol          193.00794228894 // 计算的值
-	Teff            4403
-	FeH             -0.041
+	AbsMagn         -0.10389491982089763 // +0.23
+	MassSol         1.36 // 1.38
+	RadSol          24.075
+	LumBol          168.58929488664813 // 计算的值
+	Teff            4239 // Gaia DR4
+	FeH             0.144
+	Age             4.265795188015934 // log(Age) = 9.63
 
 	BinaryOrbit     
 	{

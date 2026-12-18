@@ -137,7 +137,7 @@ StarBarycenter "斗增九/o Her/HIP 80351/Gaia DR3 4439556480967874432/TIC 36908
 Remove "28 Her"
 Star "斗增十/斗增十一/n Her/HIP 81007/Gaia DR3 4438443431600389888/TIC 281456592/28 Her/AG+05 2150/BD+05 3223/FK5 3309/GC 22244/GCRV 9515/GEN# +1.00149121/GSC 00390-02239/HD 149121/HIC 81007/HR 6158/JP11 2771/PPM 162766/SAO 121676/SKY# 29810/TD1 19286/TYC 390-2239-1/UBV 13995/UBV M 21508/YZ 5 7376/uvby98 100149121/2MASS J16323568+0531164/ALS 16576/Renson 42160/WEB 13700/Gaia DR2 4438443431599145728/11 Oph"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              16 32 35.685424668
 	Dec             5 31 16.391769564
@@ -145,5 +145,11 @@ Star "斗增十/斗增十一/n Her/HIP 81007/Gaia DR3 4438443431600389888/TIC 28
 	AppMagn         5.63
 	Class           "B9.5III"
 	// Measures     
-	AbsMagn         0.29 // 计算的值
+	AbsMagn         0.21281306945653855 // +0.0775
+	MassSol         3.055
+	RadSol          2.7625 // 2.7675
+	LumBol          92.116184260059 // 计算的值
+	Teff            10759 // Gaia DR4
+	FeH             0.572
+	Age             0.14125375446227553 // log(Age) = 8.15
 }

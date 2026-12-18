@@ -23,6 +23,45 @@ Star "Ross 643/HIP 81988/Gaia DR3 4435683451255623808/TIC 276855724/PLX 3806/LSP
 	Class           "K3"
 }
 
+// Object * l Her  ---  alpha2 CVn Variable  ---  OID=@2666907   (@@51621,15)  ---  coobox=17935 
+// Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Variable Star,alpha2 CVn Variable,Star,Infra-Red Source,UV-emission Source 
+// 参考文献：Kochukhov O, Gürsoytrak Mutlay H, Amarsi A M, 等. Surface structure 
+// of 45 Hercules: an otherwise unremarkable Ap star with a surprisingly weak 
+// magnetic field[J/OL]. Monthly Notices of the Royal Astronomical Society, 2023, 
+// 521(3): 3480-3499. https://doi.org/10.1093/mnras/stad720. 
+// DOI:10.1093/mnras/stad720.
+Star "45 Her A"
+{
+	DateUpdated     "2026-12-17"
+	ParentBody      "45 Her"
+	Class           "A1VpSi"
+	AbsMagn         -0.18
+	MassSol         2.85
+	RadSol          4.3
+	LumBol          129.7
+	Teff            9400
+	FeH             0.10
+	RotationPeriod  98.795424
+	Obliquity       42
+	Age             0.351 // 0.469
+
+	BinaryOrbit // 此恒星长期被认为是一个单星，2023年已确认为SB1
+	{
+		PeriodDays      99.51
+		Separation      0.445 // 163.06 asec
+		Epoch           2456702.6
+		ArgOfPericenter 167.1
+		MeanAnomaly     0
+	}
+}
+
+Star "45 Her B"
+{
+	ParentBody      "45 Her"
+	Class           "" // 伴星可能是一个很小的恒星
+	MassSol         0.193 // 0.295
+}
+
 // Object * 36 Her  ---  Star  ---  OID=@2666638   (@@51616,4)  ---  coobox=17927 
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
 Star "斛增五/36 Her/HIP 81634/Gaia DR3 4434301841878055296/TIC 281940607/ADS 10149 B/AG+04 2012/BD+04 3234/CCDM J16406+0413B/GC 22428/GCRV 9581/GEN# +1.00150379A/GSC 00391-02825/HD 150379/HIC 81634/HR 6194/PPM 162957/ROT 2370/SAO 121774/SKY# 30016/TYC 391-2825-1/UBV 14112/UBV M 21596/YZ 4 5516/uvby98 100150379 A/2MASS J16403515+0412258/WDS J16406+0413B/** STF 4031B/Renson 42540/** STF 2074A/PMSC 16357+0424B/Gaia DR1 4434301841878055296/WEB 13785/Gaia DR2 4434301841878055296"

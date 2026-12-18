@@ -132,6 +132,7 @@ Barycenter "ZET2 CrB Aab"
 	BinaryOrbit // SB9_2386 1997PASP..109..221G
 	{
 		PeriodDays      251.5000
+		SemiMajorAxisKm 86261840 // 124 RSun
 		Eccentricity    0.480
 		Inclination     0.0
 		AscendingNode   0.0
@@ -143,20 +144,22 @@ Barycenter "ZET2 CrB Aab"
 
 Star "ZET2 CrB Aa"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "ZET2 CrB Aab"
 	Class           "B6V"
 	AbsMagn         -0.98 // 计算的值
 	MassSol         4.13
+	RadSol          2.38
 	RotationPeriod  40.8
 
 	BinaryOrbit     
 	{
 		PeriodDays      1.7236
+		SemiMajorAxisKm 4271352.4 // 2.98 + 3.16 RSun
 		Eccentricity    0.013
-		Inclination     0.0
+		Inclination     38
 		AscendingNode   0.0
-		Epoch           2450196.281
+		Epoch           2460428.92
 		ArgOfPericenter 229.0
 		MeanAnomaly     0
 	}
@@ -164,7 +167,7 @@ Star "ZET2 CrB Aa"
 
 Star "ZET2 CrB Ab"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "ZET2 CrB Aab"
 	Class           "B7V"
 	MassSol         3.73
@@ -172,7 +175,7 @@ Star "ZET2 CrB Ab"
 
 Star "ZET2 CrB Ac"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "ZET2 CrB"
 	Class           ""
 	MassSol         3.78
@@ -187,24 +190,33 @@ Barycenter "7 CrB B/Gaia DR3 1374695306328813696/TIC 321539985/TYC 2577-1753-1/Z
 
 Star "ZET1 CrB A"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "ZET1 CrB"
 	Parallax        6.4062
 	AppMagn         5.93
 	Class           "B9V"
 	AbsMagn         -0.04 // 计算的值
-	MassSol         3.19
+	MassSol         3.24
+	RadSol          2.63
+	LumBol          194.5
+	Teff            13292
 
 	BinaryOrbit     
 	{
-		PeriodDays      9.5
+		PeriodDays      4.06
+		Separation      0.0744680918318524 // 0.49 RSun
+		Eccentricity    0.16
+		Epoch           2460429.46
+		ArgOfPericenter 82
+		MeanAnomaly     0
 	}
 }
 
 Star "ZET1 CrB B"
 {
 	ParentBody      "ZET1 CrB"
-	Class           "A0.1?"
+	Class           ""
+	MassSol         0.1022677529300763 // 根据主星轨道计算
 }
 
 // Object * nu.02 Boo  ---  Double or Multiple Star  ---  OID=@542767   (@@11621,1)  ---  coobox=1346 

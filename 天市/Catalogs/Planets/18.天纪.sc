@@ -2,10 +2,16 @@
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Infra-Red Source,UV-emission Source 
 Star "25 Her A"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "25 Her"
 	Class           "A5V"
-	AbsMagn         1.14 // 计算的值
+	AbsMagn         1.0437733662317978 // -0.0975
+	MassSol         1.555
+	RadSol          2.85
+	LumBol          24.295700323072786 // 计算的值
+	Teff            7591 // Gaia DR4
+	FeH             -0.625
+	Age             1.7278259805078662 // log(Age) = 9.2375
 
 	BinaryOrbit // 系统生成
 	{

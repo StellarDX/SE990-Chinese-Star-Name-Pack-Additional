@@ -77,9 +77,10 @@ Star "ETA CrB C/GJ 584 C/TIC 283856287/2MASS J15232263+3014562/2MASSW J1523226+3
 
 // Object * kap CrB b  ---  Extra-solar Planet  ---  OID=@4088491   (@@-1,255)  ---  coobox=17874 
 // Object types: Extra-solar Planet,Star,Extra-solar Planet Candidate 
+Remove "KAP CrB b" {ParentBody "KAP CrB"}
 Planet	"KAP CrB b/HD 142091b"
 {
-	ParentBody     "KAP CrB"
+	ParentBody     "HD 142091"
 	DiscMethod     "RadVel"
 	DiscDate       "2007"
 	MassJup        1.811
@@ -100,11 +101,11 @@ Remove "TAU CrB A" {ParentBody "TAU CrB"}
 Remove "TAU CrB B" {ParentBody "TAU CrB"}
 Star "TAU CrB A"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "HIP 79119"
 	Class           "K1III-IV"
 	AbsMagn         2.03
-	MassKg          3.28655408655832e+30 // log(g) = 3.1 cm/s^2
+	MassSol         1.45
 	RadSol          6
 	LumBol          16.2
 	Teff            4742
