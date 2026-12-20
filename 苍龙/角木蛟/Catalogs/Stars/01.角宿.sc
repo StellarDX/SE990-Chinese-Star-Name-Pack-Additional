@@ -254,13 +254,19 @@ Star "角宿增十五/49 Vir/HIP 64078/Gaia DR3 3622819624439843072/TIC 13491109
 Remove "66 Vir"
 Star "角宿增十六/66 Vir/HIP 65420/Gaia DR3 3635080656558301184/TIC 114960770/1RXS J132433.7-050947/2E 3034/BD-04 3472/GC 18135/GCRV 7960/GEN# +1.00116568/GSC 04965-01204/HD 116568/HIC 65420/HR 5050/PPM 196481/ROT 1961/SAO 139324/SKY# 24736/TD1 16825/TYC 4965-1204-1/UBV 12091/UBV M 19352/YZ 94 4840/uvby98 100116568/2MASS J13243322-0509504/2E 1321.9-0454/WISEA J132433.34-050950.7/WEB 11545/Gaia DR2 3635080656558301184"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-18"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              13 24 33.2485660488
 	Dec             -5 9 50.404470804
 	Parallax        37.483
 	AppMagn         5.749
-	Class           "K2IV?"
+	Class           "K2IV?" // Gaia测得的径向速度曲线呈现为规律性摆动，可能有一个大约0.2个太阳质量的物体以大约934天的轨道周期和大约0.8的离心率绕行
 	// Measures     
-	AbsMagn         3.62 // 计算的值
+	AbsMagn         3.6181217146146345 // -50E-6
+	MassSol         1.2725
+	RadSol          1.41
+	LumBol          3.475115410044453 // 计算的值
+	Teff            6637 // Gaia DR4
+	FeH             -0.050
+	Age             1.8620871366628655 // log(Age) = 9.27
 }

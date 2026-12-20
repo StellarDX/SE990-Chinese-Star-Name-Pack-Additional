@@ -4,15 +4,16 @@ Remove "6 Boo A" {ParentBody "6 Boo"}
 Remove "6 Boo B" {ParentBody "6 Boo"}
 Star "6 Boo A"
 {
-	DateUpdated     "2024-05-24"
+	DateUpdated     "2026-12-19"
 	ParentBody      "HIP 67480"
 	Class           "K4III"
 	AbsMagn         -0.49
-	MassKg          8.51148770802711e+30 // log(g) = 1.910 cm/s^2
-	RadSol          38
-	LumBol          430.124
-	Teff            4050
+	MassSol         5.0
+	RadSol          36
+	LumBol          382
+	Teff            4185
 	FeH             -0.24
+	Age             1.9
 
 	BinaryOrbit     
 	{
@@ -26,7 +27,7 @@ Star "6 Boo A"
 
 Star "6 Boo B"
 {
-	DateUpdated     "2024-05-24"
+	DateUpdated     "2026-12-19"
 	ParentBody      "HIP 67480"
 	Class           "M8V"
 }
@@ -35,12 +36,12 @@ Star "6 Boo B"
 // Object types: High Proper Motion Star,Mid-IR Source (3 to 30 µm),Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,X-ray Source 
 Star "1 Boo A"
 {
-	DateUpdated     "2024-05-24"
+	DateUpdated     "2026-12-19"
 	ParentBody      "1 Boo"
 	Class           "A1V"
 	AbsMagn         0.79
 	MassSol         2.54
-	Radius          1782999.04876472 // 计算的值
+	RadSol          2.5
 	LumBol          56
 	Teff            9863
 	Age             0.323
@@ -53,12 +54,12 @@ Star "1 Boo A"
 
 Star "1 Boo B"
 {
-	DateUpdated     "2024-05-24"
+	DateUpdated     "2026-12-19"
 	ParentBody      "1 Boo"
 	Class           "Am"
 	MassSol         1.02
-	Radius          497969.903728063 // 计算的值
+	RadSol          1.1
 	LumBol          0.76
-	Teff            6370
+	Teff            5370
 	Age             0 // PreMS (HAe?)
 }

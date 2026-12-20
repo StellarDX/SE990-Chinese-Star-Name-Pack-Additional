@@ -34,10 +34,16 @@ Star "64 Vir B"
 // Object types: High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),High Proper Motion Star,Variable Star,Star,Infra-Red Source 
 Star "84 Vir A"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-18"
 	ParentBody      "84 Vir"
 	Class           "K2IIIb:CN0.5"
-	AbsMagn         1.02 // 计算的值
+	AbsMagn         1.0192366375963515 // 0.0025
+	MassSol         1.07
+	RadSol          10.425
+	LumBol          45.419477867490336 // 计算的值
+	Teff            4641 // Gaia DR4
+	FeH             0.116
+	Age             9.332543007969925 // log(Age) = 9.97
 
 	BinaryOrbit     
 	{
@@ -49,10 +55,16 @@ Star "84 Vir A"
 // Object types: High Proper Motion Star,Double or Multiple Star,Star 
 Star "84 Vir B/Gaia DR3 3713442334873031040/ADS 9000 B/BD+04 2775B/CSI+04 2775 3/GCRV 8108/HD 119425B/IDS 13380+0403 B/WDS J13431+0332B/** STF 1777B/TYC 311-1612-2/WEB 11800/Gaia DR2 3713442334873031040"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-18"
 	ParentBody      "84 Vir"
 	Parallax        13.0174
 	AppMagn         8.23
 	Class           "G3IV"
-	AbsMagn         3.8 // 计算的值
+	AbsMagn         3.797621250496092 // -0.005
+	MassSol         0.81
+	RadSol          1.575
+	LumBol          2.8139427216206636 // 计算的值
+	Teff            5957 // Gaia DR4
+	FeH             -0.883
+	Age             12.589254117941662 // log(Age) = 10.1
 }
