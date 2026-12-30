@@ -75,6 +75,7 @@ Barycenter "86 Vir AB"
 	{
 		Period          61974
 		Separation      2764.82378272975 // 26.62 asec
+		PositionAngle   162
 	}
 }
 
@@ -82,15 +83,22 @@ Barycenter "86 Vir AB"
 // Object types: Double or Multiple Star,Star 
 Star "86 Vir A/TYC 5549-1342-1/CCDM J13459-1226A/** BU 935A/ADS 9018 A/HD 119853A/WDS J13459-1226A"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-21"
 	ParentBody      "86 Vir AB"
 	Class           "G8III"
-	AbsMagn         3.32 // 计算的值
+	AbsMagn         0.4027029616204116 // -0.075
+	MassSol         1.75
+	RadSol          11.05
+	LumBol          65.611392743837 // 计算的值
+	Teff            4942 // Gaia DR4
+	FeH             -0.205
+	Age             1.9952623149688828 // log(Age) = 9.3
 
 	BinaryOrbit     
 	{
 		Period          677.653
 		Separation      121.519321380969 // 1.17 asec
+		PositionAngle   306
 	}
 }
 
@@ -98,7 +106,7 @@ Star "86 Vir A/TYC 5549-1342-1/CCDM J13459-1226A/** BU 935A/ADS 9018 A/HD 119853
 // Object types: Double or Multiple Star,Star 
 Star "86 Vir B/TYC 5549-1342-2/CCDM J13459-1226B/** BU 935B/ADS 9018 B/HD 119853B/WDS J13459-1226B"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-21"
 	ParentBody      "86 Vir AB"
 	Class           ""
 	MassSol         1.33
@@ -115,19 +123,22 @@ Barycenter "UCAC4 388-062040/WISEA J134556.80-122600.5/TIC 290128473/ADS 9018 CD
 // Object types: Double or Multiple Star,Star 
 Star "** STF 1780C/Gaia DR3 3613137118887389056/Gaia DR2 3613137118887389056/CCDM J13459-1226C/ADS 9018 C/WDS J13459-1226C"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-21"
 	ParentBody      "UCAC4 388-062040"
 	Class           ""
-	MassKg          1.49791927336229e+30 // log(g) = 4.576 cm/s^2
-	RadSol          0.7405 // Gaia DR3
-	LumBol          0.263340327906084 // 计算的值
-	Teff            4805
-	FeH             -0.029
+	//AbsMagn          // +0.2
+	MassSol         0.7675 // 0.7725
+	RadSol          0.7325
+	LumBol          0.28137948276329927 // 计算的值
+	Teff            4912 // Gaia DR4
+	FeH             0.028
+	Age             7.498942093324558 // log(Age) = 9.875
 
 	BinaryOrbit     
 	{
 		Period          2980
 		Separation      235.768234192144 // 2.27 asec
+		PositionAngle   268
 	}
 }
 
@@ -135,8 +146,14 @@ Star "** STF 1780C/Gaia DR3 3613137118887389056/Gaia DR2 3613137118887389056/CCD
 // Object types: Double or Multiple Star,Star 
 Star "** STF 1780D/Gaia DR3 3613113651185742336/Gaia DR2 3613113651185742336/CCDM J13459-1226D/ADS 9018 D/WDS J13459-1226D"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-21"
 	ParentBody      "UCAC4 388-062040"
 	Class           ""
-	MassSol         0.68
+	//AbsMagn          // +0.675
+	MassSol         0.705
+	RadSol          0.679
+	LumBol          0.20197407968810502 // 计算的值
+	Teff            4696 // Gaia DR4
+	FeH             -0.095
+	Age             7.943282347242821 // log(Age) = 9.9
 }

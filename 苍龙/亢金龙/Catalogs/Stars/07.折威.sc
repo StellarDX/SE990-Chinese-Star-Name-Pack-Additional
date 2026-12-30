@@ -54,7 +54,7 @@ Star "折威增四/55 Hya/HIP 72323/Gaia DR3 6228830098311576320/TIC 93155/CD-25
 Remove "56 Hya"
 Star "折威增五/56 Hya/HIP 72357/Gaia DR3 6228798830949582976/TIC 99433/PLX 3344/CD-25 10537/CPD-25 5495/FK5 1385/GC 19904/GCRV 8592/GEN# +1.00130259/GSC 06751-01895/HD 130259/HIC 72357/HR 5516/N30 3340/PMC 90-93 973/PPM 263407/SAO 182882/SKY# 26866/SRS 31385/TYC 6751-1895-1/UBV M 20368/YZ 115 10626/2MASS J14474479-2605148/PLX 3344.00/IRAS 14448-2552/AKARI-IRC-V1 J1447448-260515/WEB 12441/Gaia DR2 6228798830949582976"
 {
-	DateUpdated     "2024-05-24"
+	DateUpdated     "2026-12-30"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              14 47 44.8064191512
 	Dec             -26 5 15.00192402
@@ -62,12 +62,13 @@ Star "折威增五/56 Hya/HIP 72357/Gaia DR3 6228798830949582976/TIC 99433/PLX 3
 	AppMagn         5.229
 	Class           "G8III" // G8/K0III
 	// Measures     
-	AbsMagn         0.266 // 计算的值
-	MassSol         0.815993680299958 // log(g) = 2.291 cm/s^2
-	RadSol          10.7 // Gaia DR3
-	LumBol          58.2585557053097 // 计算的值
-	Teff            4875
-	FeH             -0.495
+	AbsMagn         0.2287238769359826 // +0.0375
+	MassSol         2.425
+	RadSol          11.375
+	LumBol          73.96313821894917 // 计算的值
+	Teff            5019 // Gaia DR4
+	FeH             -0.013
+	Age             0.7413102413009162 // log(Age) = 8.87
 }
 
 // Object * 14 Lib  ---  Star  ---  OID=@11583422   (@@-1,255)  ---  coobox=16255 

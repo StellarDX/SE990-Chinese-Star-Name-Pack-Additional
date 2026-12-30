@@ -72,7 +72,7 @@ Star "天田增四(角宿)/天田增五(角宿)/92 Vir/HIP 68092/Gaia DR3 366385
 Remove "90 Vir"
 Star "天田增六(角宿)/p Vir/HIP 67929/Gaia DR3 3658773654668021248/TIC 176965438/PLX 3172/90 Vir/AG-01 1795/BD-00 2758/FK5 3107/GC 18800/GCRV 8203/GEN# +1.00121299/GSC 04968-01517/HD 121299/HIC 67929/HR 5232/IRAS 13521-0115/IRC +00238/PPM 179180/ROT 2010/SAO 139613/SKY# 25511/TYC 4968-1517-1/UBV 12373/UBV M 19826/YZ 91 3651/uvby98 100121299/2MASS J13544214-0130112/PLX 3172.00/WEB 11934/Gaia DR2 3658773654668021248"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-21"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              13 54 42.1451337
 	Dec             -1 30 11.24179596
@@ -80,5 +80,11 @@ Star "天田增六(角宿)/p Vir/HIP 67929/Gaia DR3 3658773654668021248/TIC 1769
 	AppMagn         5.159
 	Class           "K1II" // K1/2II/III
 	// Measures     
-	AbsMagn         0.73 // 计算的值
+	AbsMagn         0.7239004937341206 // +0.005
+	MassSol         1.75
+	RadSol          10.675
+	LumBol          53.4564936577385 // 计算的值
+	Teff            4777 // Gaia DR4
+	FeH             0.146
+	Age             2.1134890398366433 // log(Age) = 9.325
 }
