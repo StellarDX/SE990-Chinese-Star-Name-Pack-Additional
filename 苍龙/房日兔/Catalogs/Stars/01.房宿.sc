@@ -73,7 +73,7 @@ StarBarycenter "房宿增五/2 Sco/HIP 77840/GEN# +1.00142114/TIC 24073753/ADS 9
 Remove "4 Sco"
 Star "房宿增六/4 Sco/HIP 77984/Gaia DR3 6235362022019967232/TIC 77390459/CD-25 11190/CEL 4405/CPD-25 5691/GC 21371/GCRV 65790/GEN# +1.00142445/GSC 06787-02513/HD 142445/HIC 77984/HR 5917/PPM 264865/SAO 183931/SKY# 28754/SRS 43369/TD1 18664/TYC 6787-2513-1/UBV M 21024/YZ 116 11209/uvby98 100142445/2MASS J15553008-2615574/Gaia DR2 6235362022019967232"
 {
-	DateUpdated     "2024-05-27"
+	DateUpdated     "2027-01-02"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              15 55 30.0735638472
 	Dec             -26 15 57.537358092
@@ -82,8 +82,9 @@ Star "房宿增六/4 Sco/HIP 77984/Gaia DR3 6235362022019967232/TIC 77390459/CD-
 	Class           "A3V"
 	// Measures     
 	AbsMagn         0.17
-	MassSol         2.64
-	Radius          3183993.81383808 // 计算的值
-	LumBol          92
+	MassSol         2.1
+	RadSol          3.9
+	LumBol          67
 	Teff            8356
+	Age             0.447
 }
